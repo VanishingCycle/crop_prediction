@@ -13,13 +13,13 @@ st.title("🌾 Crop Predictor")
 st.write("This AI predicts what kind of crop you should grow according to soil characteristics.")
 
 st.header("Crop characteristic")
-N = st.number_input("Nitrogen", 0, 200, 50, step=1)
-P = st.number_input("Phosphorus", 0, 200, 53, step=1)
-K = st.number_input("Potassium", 0, 250, 49, step=1)
-temperature = st.number_input("temperature", 0.0, 50.0, 25.000000)
-humidity = st.number_input("humidity", 0.0, 120.0, 71.000000)
-ph = st.number_input("ph", 0.0, 14.0, 7.000000)
-rainfall = st.number_input("rainfall", 20.0, 400.0, 103.000000)
+N = st.number_input("Nitrogen (kg/ha)", 0, 200, 50, step=1)
+P = st.number_input("Phosphorus (kg/ha)", 0, 200, 53, step=1)
+K = st.number_input("Potassium (kg/ha)", 0, 250, 49, step=1)
+temperature = st.number_input("Temperature (°C)", 0.0, 50.0, 25.000000)
+humidity = st.number_input("Humidity (%)", 0.0, 100.0, 71.000000)
+ph = st.number_input("PH", 0.0, 14.0, 7.000000)
+rainfall = st.number_input("Rainfall (mm/month)", 20.0, 400.0, 103.000000)
 
 
 if st.button("Predict crop"):
